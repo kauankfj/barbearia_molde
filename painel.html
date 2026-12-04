@@ -5,15 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minha conta — Barbershop</title>
-
     <link rel="stylesheet" href="style.css">
+
     <script type="module" src="app.js"></script>
+    <script type="module" src="meus-agendamentos.js"></script>
 </head>
 
 <body class="auth-body">
 
     <header class="site-header">
-
         <a class="logo" href="index.html">
             <span class="logo-icon">✂</span>
             <span class="logo-small">HAIRCUT & SHAVE</span>
@@ -24,7 +24,6 @@
         <button class="button button-outline" id="logout-button">
             Sair
         </button>
-
     </header>
 
     <main class="customer-area">
@@ -34,21 +33,27 @@
         <h1>Olá, <em id="client-name">cliente</em>.</h1>
 
         <section class="customer-card">
-
             <h2>Agendamentos</h2>
-
-            <p>Escolha o melhor horário para cortar o cabelo.</p>
+            <p>Escolha seu próximo horário.</p>
 
             <a href="agendamento.html" class="button">
                 Agendar horário
             </a>
-
         </section>
 
         <br>
 
         <section class="customer-card">
+            <h2>Meus horários</h2>
 
+            <div id="lista-agendamentos">
+                <p>Carregando seus agendamentos...</p>
+            </div>
+        </section>
+
+        <br>
+
+        <section class="customer-card">
             <h2>Meu cadastro</h2>
 
             <p>
@@ -65,7 +70,6 @@
                 <span>WhatsApp</span>
                 <strong id="profile-phone">—</strong>
             </p>
-
         </section>
 
         <p class="form-message" id="form-message"></p>

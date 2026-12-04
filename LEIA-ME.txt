@@ -1,0 +1,31 @@
+MODELO BARBERSHOP — ESTILO DA REFERÊNCIA
+
+Páginas:
+- index.html: Início, carrossel, formas de pagamento e serviços
+- contato.html: informações e formulário visual de contato
+- sobre.html: apresentação e história editável
+- cadastro.html: cadastro conectado ao Supabase
+- login.html: login conectado ao Supabase
+- painel.html: área do cliente
+- style.css: cores, tamanhos e aparência geral
+- site.js: carrossel, menu mobile e formulário de contato demonstrativo
+- app.js: autenticação e perfil de cliente no Supabase
+- supabase_politicas.sql: SQL de referência para tabela e políticas RLS
+
+CONFIGURAR SUPABASE:
+1. Abra app.js.
+2. Substitua COLE_A_URL_DO_PROJETO pela URL do seu projeto.
+3. Substitua COLE_A_CHAVE_PUBLICA pela chave pública (anon/publishable).
+   Não use service_role/secret no navegador.
+4. Execute supabase_politicas.sql no Editor SQL somente se quiser recriar
+   as políticas com esses nomes. O script não recria a tabela.
+
+IMPORTANTE:
+- Nome, endereço, telefone, horários, preços e textos são exemplos editáveis.
+- As imagens da referência foram substituídas por blocos gráficos ilustrativos;
+  você pode colocar fotos reais depois.
+- O formulário de contato é demonstrativo; ainda não envia e-mail nem WhatsApp.
+- O agendamento online ainda não foi implementado.
+- Rode com Live Server ou outro servidor local, não abrindo os arquivos via file://.
+- Com confirmação de e-mail ativada, o perfil é criado no primeiro login após a
+  confirmação, usando os metadados enviados durante o cadastro.

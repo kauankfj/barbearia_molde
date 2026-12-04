@@ -3,7 +3,7 @@ import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 const SUPABASE_URL = "https://pcbgjetxrpqnekyppyid.supabase.co";
 
 // Cole aqui a mesma chave pública do seu app.js
-const SUPABASE_PUBLIC_KEY = "COLE_SUA_CHAVE_PUBLICA_AQUI";
+const SUPABASE_PUBLIC_KEY = "sb_publishable_4RvnnA482ijpj0WG-jhW9A_-pMcfr5_";
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLIC_KEY);
 

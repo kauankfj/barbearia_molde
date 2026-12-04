@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar horário — Barbershop</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="agendamento.js"></script>
+
+    <style>
+        .booking-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .booking-form label {
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .booking-form input,
+        .booking-form select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #e3e7ea;
+            border-radius: 7px;
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .booking-form button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body class="auth-body">
+
+    <header class="site-header">
+
+        <a class="logo" href="painel.html">
+            <span class="logo-icon">✂</span>
+            <span class="logo-small">HAIRCUT & SHAVE</span>
+            <strong>BARBERSHOP</strong>
+            <span class="logo-line">EST. 2026</span>
+        </a>
+
+        <a href="painel.html" class="button button-outline">
+            Voltar
+        </a>
+
+    </header>
+
+    <main class="customer-area">
+
+        <span class="eyebrow">ÁREA DO CLIENTE</span>
+
+        <h1>Agende seu <em>horário.</em></h1>
+
+        <section class="customer-card">
+
+            <h2>Novo agendamento</h2>
+
+            <p>Escolha o serviço, a data e o horário desejado.</p>
+
+            <form id="booking-form" class="booking-form">
+
+                <div>
+                    <label for="servico">Serviço</label>
+                    <select id="servico" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="Corte de cabelo">Corte de cabelo</option>
+                        <option value="Barba">Barba</option>
+                        <option value="Corte + Barba">Corte + Barba</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="data">Data</label>
+                    <input type="date" id="data" required>
+                </div>
+
+                <div>
+                    <label for="horario">Horário</label>
+                    <select id="horario" required>
+                        <option value="">Selecione um horário</option>
+                        <option value="09:00">09:00</option>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="13:00">13:00</option>
+                        <option value="14:00">14:00</option>
+                        <option value="15:00">15:00</option>
+                        <option value="16:00">16:00</option>
+                        <option value="17:00">17:00</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button">
+                    Confirmar agendamento
+                </button>
+
+            </form>
+
+            <p class="form-message" id="form-message"></p>
+
+        </section>
+
+    </main>
+
+    <footer class="simple-footer">
+        © 2026 BARBERSHOP
+    </footer>
+
+</body>
+</html>
